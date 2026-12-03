@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import type { Game } from "../models/Game";
+import { Link } from "react-router";
 
 export default function Home() {
     const [games, setGames] = useState<Game[] | null>(null)
@@ -22,6 +23,10 @@ export default function Home() {
                     <h3>{game.title}</h3>
                     <p>{game.genre.title}</p>
                     <p>{game.platform.name}</p>
+
+                    <Link to={`/games/${game.id}`} state={{title: game.title}}>
+                        Go To Game
+                    </Link>
                 </div>
             ))}
         </div>
