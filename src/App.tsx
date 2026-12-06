@@ -7,6 +7,7 @@ import Home from "./pages/Home";
 import GameDetails from "./pages/GameDetails";
 
 import SiteHeader from "./components/SiteHeader";
+import SiteFooter from "./components/SiteFooter";
 
 function App() {
   
@@ -31,14 +32,19 @@ function App() {
 
     return (
         <>
+          <div className="flex min-h-screen flex-col">
             <SiteHeader
                 theme={theme}
                 onToggleTheme={toggleTheme}
             />
-            <Routes>
-                <Route path="/" element={<Home />} />
-                <Route path="/games/:id" element={<GameDetails />} />
-            </Routes>
+            <main className="flex-1">
+              <Routes>
+                  <Route path="/" element={<Home />} />
+                  <Route path="/games/:id" element={<GameDetails />} />
+              </Routes>
+            </main>
+            <SiteFooter />
+          </div>
         </>
     );
 }

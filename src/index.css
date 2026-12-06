@@ -3,7 +3,7 @@
 /* Themes */
 :root {
   
-  
+  --border: #D9A441;
 
   /* Rarities */
   --rarity-junk: #756b5d;
@@ -13,6 +13,9 @@
   --rarity-epic: #8265e8;
   --rarity-legendary: #d9a441;
   --rarity-mythic: #f05b64;
+
+  --font-body: "Montserrat", sans-serif;
+  --font-display: "Merriweather", serif;
 }
 
 :root {
@@ -27,6 +30,7 @@
   --surface-raised: #272a23;
 
   --text: #ddd4c5;
+  --text-muted: #8e9185;
 
 }
 
@@ -34,14 +38,15 @@
   color-scheme: light;
 
   --primary: #008f62;
-  --secondary: #454B32;
+  --secondary: #d5e9df;
   --bg: #f2f0e7;
 
   --surface: #ffffff;
   --surface-hover: #eeece4;
-  --surface-raised: #e8e5dc
+  --surface-raised: #e8e5dc;
 
   --text: #242820;
+  --text-muted: #77796f;
 }
 
 @theme {
@@ -51,6 +56,9 @@
   --color-background: var(--bg);
 
   --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+
+  --color-border: var(--border);
 
   --color-rarity-junk: var(--rarity-junk);
   --color-rarity-common: var(--rarity-common);
@@ -60,14 +68,15 @@
   --color-rarity-legendary: var(--rarity-legendary);
   --color-rarity-mythic: var(--rarity-mythic);
 
+    --font-display: var(--font-display);
+    --font-body: var(--font-body);
+
   --container-site: 1440px;
 }
 
 body {
-    background-color: var(--bg);
     color: var(--text);
     font-family: var(--font-body);
-    margin: 0;
 }
 
 #root {
