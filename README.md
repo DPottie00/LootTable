@@ -1,32 +1,23 @@
-# React + TypeScript + Vite
+# TheLootTable (Work-In-Progress)
+---
+The Loot Table Admin Work-in-Progress video game review platform web application with a goal of capturing the feel of classic loot tiers in gaming.
+Games are given rarities based on their average review score:
+##### Junk -> Common -> Uncommon -> Rare -> Epic -> Legendary -> Mythic
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+> The Loot Table is still in the early stages of planning and development.
+>
+> Core features are still in the process of being designed and implemented
 
-Currently, two official plugins are available:
+This webpage is the public facing view of The Loot Table system, driven by data management through a admin dashboard and API
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Implemented
+- Get All Game Data
+- Get Id Game Data
+- Basic palette/Theming
 
-## React Compiler
+## To be Implemented
+-Lots of styling
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Technologies
+- React + TypeScript + Vite
+- TailwindCSS
