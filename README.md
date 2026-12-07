@@ -16,7 +16,7 @@ This webpage is the public facing view of The Loot Table system, driven by data 
 - Basic palette/Theming
 
 ## To be Implemented
--Lots of styling
+- Lots of styling
 
 ## Technologies
 - React + TypeScript + Vite
